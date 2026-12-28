@@ -1,0 +1,6 @@
+{
+  "name": "Najuum Sweets",
+  "description": "A luxury pink dessert boutique offering handcrafted cakes, cupcakes, cookies, donuts, chocolates, and special desserts with WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
